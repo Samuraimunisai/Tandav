@@ -1,0 +1,23 @@
+body {
+  font-family: Helvetica, sans-serif;
+  background-color: black;
+  text-align: center;
+}
+
+h1 {
+  color: teal;
+}
+
+button {
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+#myImage:hover {
+  transform: scale(1.2);
+  transition: 0.3s ease;
+}
